@@ -14,7 +14,7 @@ public class Main {
 
         //Задача 3//
         fullName = "Иванов Семён Семёнович";
-        String correctFullName = fullName.replace("ё", "е");
-        System.out.println("Данные Ф. И. О. сотрудника — "+correctFullName);
+        String FullName = fullName.replace("ё", "е");
+        System.out.println("Данные Ф. И. О. сотрудника — "+FullName);
     }
 }
